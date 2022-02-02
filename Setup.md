@@ -48,6 +48,6 @@
 
 <!-- References section -->
 
-[contributing]: ./docs/contributing.md
+[contributing]: ./contributing.md
 [docker-install]: https://docs.docker.com/get-docker/
 [docker-compose-install]: https://docs.docker.com/compose/install/
