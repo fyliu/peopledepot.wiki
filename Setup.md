@@ -2,7 +2,7 @@
 
 ---
 
-**Note:** See [Contributing.md][contributing] for full instructions
+**Note:** See [Contributing][contributing] for full instructions
 
 ---
 
@@ -48,6 +48,6 @@
 
 <!-- References section -->
 
-[contributing]: ./contributing.md
+[contributing]: ./contributing
 [docker-install]: https://docs.docker.com/get-docker/
 [docker-compose-install]: https://docs.docker.com/compose/install/
